@@ -1,0 +1,3 @@
+// helpers/uuid.js
+const { v4: uuidv4 } = require('uuid');
+module.exports = uuidv4; // export the function directly
